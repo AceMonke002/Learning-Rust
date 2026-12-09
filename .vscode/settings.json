@@ -1,0 +1,15 @@
+{
+  // rust-analyzer only auto-discovers the root workspace. The fix_errors/
+  // packages are separate workspaces, so they are listed explicitly to get
+  // inline errors and hints while you fix them. Add new ones here.
+  "rust-analyzer.linkedProjects": [
+    "Cargo.toml",
+    "lessons/02_variables/fix_errors/Cargo.toml",
+    "lessons/03_data_types/fix_errors/Cargo.toml",
+    "lessons/04_functions/fix_errors/Cargo.toml",
+    "lessons/05_control_flow/fix_errors/Cargo.toml"
+  ],
+  "rust-analyzer.check.command": "clippy",
+  "editor.formatOnSave": true,
+  "[rust]": { "editor.defaultFormatter": "rust-lang.rust-analyzer" }
+}

@@ -1,0 +1,9 @@
+[package]
+name = "l03_data_types_fix"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# This package is its own workspace on purpose: its exercises don't compile
+# until you fix them, so they're kept out of the main `cargo build --workspace`.
+[workspace]

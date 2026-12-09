@@ -1,0 +1,6 @@
+# Reference solutions: a separate workspace that mirrors lessons/.
+# Only look here after you've solved an exercise (or you're truly stuck).
+#   cargo test --manifest-path solutions/Cargo.toml
+[workspace]
+resolver = "3"
+members = ["[0-9]*"]

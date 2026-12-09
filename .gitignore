@@ -1,0 +1,3 @@
+target/
+# fix_errors packages are standalone workspaces; their lock files are noise
+**/fix_errors/Cargo.lock
