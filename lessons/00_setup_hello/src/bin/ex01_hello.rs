@@ -7,7 +7,7 @@
 // Test: cargo test -p l00_setup_hello --bin ex01_hello   (or: ./x 00 ex01)
 
 fn greeting() -> &'static str {
-    todo!("return the greeting")
+    "Hello, world!"
 }
 
 fn main() {

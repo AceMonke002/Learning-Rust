@@ -6,17 +6,17 @@
 // Test: ./x 00 ex03
 
 /// The manifest: package name, version, edition, dependencies.
-const MANIFEST_FILE: &str = "TODO";
+const MANIFEST_FILE: &str = "Cargo.toml";
 /// Records the exact dependency versions that were resolved.
-const LOCK_FILE: &str = "TODO";
+const LOCK_FILE: &str = "Cargo.lock";
 /// Source file of the default binary that `cargo new` creates.
-const DEFAULT_BINARY_SOURCE: &str = "TODO";
+const DEFAULT_BINARY_SOURCE: &str = "src/main.rs";
 /// Folder where each .rs file becomes an extra binary (like these exercises).
-const EXTRA_BINARIES_DIR: &str = "TODO";
+const EXTRA_BINARIES_DIR: &str = "src/bin";
 /// Where `cargo build` puts the debug executable.
-const DEBUG_OUTPUT_DIR: &str = "TODO";
+const DEBUG_OUTPUT_DIR: &str = "target/debug";
 /// The function every binary starts executing in.
-const ENTRY_FUNCTION: &str = "TODO";
+const ENTRY_FUNCTION: &str = "main";
 
 fn main() {
     println!("{MANIFEST_FILE} {LOCK_FILE} {DEFAULT_BINARY_SOURCE}");

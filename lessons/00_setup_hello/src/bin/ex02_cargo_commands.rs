@@ -7,15 +7,15 @@
 // Test: ./x 00 ex02
 
 /// Create a new binary project in a folder called `hello`.
-const CREATE_PROJECT: &str = "TODO";
+const CREATE_PROJECT: &str = "cargo new hello";
 /// Compile the project and then run the binary.
-const COMPILE_AND_RUN: &str = "TODO";
+const COMPILE_AND_RUN: &str = "cargo run";
 /// Compile (debug profile) without running.
-const COMPILE_ONLY: &str = "TODO";
+const COMPILE_ONLY: &str = "cargo build";
 /// Type-check only: fastest feedback, produces no binary.
-const TYPECHECK_ONLY: &str = "TODO";
+const TYPECHECK_ONLY: &str = "cargo check";
 /// Compile with optimizations (output goes to target/release).
-const OPTIMIZED_BUILD: &str = "TODO";
+const OPTIMIZED_BUILD: &str = "cargo build --release";
 
 fn main() {
     println!("new:     {CREATE_PROJECT}");

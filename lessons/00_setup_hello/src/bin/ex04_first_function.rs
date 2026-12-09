@@ -9,7 +9,7 @@
 // Test: ./x 00 ex04
 
 fn shout(word: &str) -> String {
-    todo!("uppercase + exclamation mark")
+    word.to_uppercase() + "!"
 }
 
 fn main() {

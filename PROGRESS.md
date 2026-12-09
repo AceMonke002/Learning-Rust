@@ -5,10 +5,10 @@ Tick a box (`- [x]`) when an exercise's tests pass **and** `./x NN exNN clippy` 
 ## Part A: Basics
 
 ### 00 setup_hello
-- [ ] ex01_hello
-- [ ] ex02_cargo_commands
-- [ ] ex03_project_layout
-- [ ] ex04_first_function
+- [x] ex01_hello
+- [x] ex02_cargo_commands
+- [x] ex03_project_layout
+- [x] ex04_first_function
 
 ### 01 printing_formatting
 - [ ] ex01_display_vs_debug
