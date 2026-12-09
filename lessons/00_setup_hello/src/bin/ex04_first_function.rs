@@ -14,7 +14,7 @@ fn shout(word: &str) -> String {
 
 fn main() {
     // TODO 2: call `shout` and print what it returns
-    println!("{}", shout("todo"));
+    println!("{}", shout("Enrique"));
 }
 
 #[cfg(test)]
