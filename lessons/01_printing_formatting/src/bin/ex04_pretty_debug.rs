@@ -15,12 +15,12 @@ struct Point {
 
 /// compact(&Point { x: 1, y: 2 }) == "Point { x: 1, y: 2 }"
 fn compact(p: &Point) -> String {
-    todo!()
+    format!("{p:?}")
 }
 
 /// Pretty-printed: one field per line, indented by 4 spaces, trailing commas.
 fn pretty(p: &Point) -> String {
-    todo!()
+    format!("{p:#?}")
 }
 
 fn main() {

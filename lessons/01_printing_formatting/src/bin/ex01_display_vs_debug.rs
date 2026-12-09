@@ -7,22 +7,22 @@
 
 /// show_number(42) == "n = 42"   (Display: `{}`)
 fn show_number(n: i32) -> String {
-    todo!()
+    format!("n = {}", n)
 }
 
 /// show_quoted("hi") == "\"hi\""   (Debug of a &str includes the quotes)
 fn show_quoted(s: &str) -> String {
-    todo!()
+    format!("{:?}", s)
 }
 
 /// show_list(&[1, 2, 3]) == "[1, 2, 3]"   (slices only implement Debug)
 fn show_list(v: &[i32]) -> String {
-    todo!()
+    format!("{:?}", v)
 }
 
 /// show_scores("ann", &[7, 9]) == "scores for ann: [7, 9]"
 fn show_scores(name: &str, scores: &[i32]) -> String {
-    todo!()
+    format!("scores for {}: {:?}", name, scores)
 }
 
 fn main() {

@@ -7,19 +7,19 @@
 /// intro("Ferris", 7) == "Ferris is 7 years old"
 /// Use inline names: `{name}` instead of `{}`.
 fn intro(name: &str, age: u32) -> String {
-    todo!()
+    format!("{name} is {age} years old")
 }
 
 /// echo_twice("hey") == "hey hey"
 /// Pass `word` as ONE argument and refer to it twice by position: `{0}`.
 fn echo_twice(word: &str) -> String {
-    todo!()
+    format!("{0} {0}", word)
 }
 
 /// in_braces("x") == "{x}"
 /// Hint: a literal brace is written `{{` or `}}`.
 fn in_braces(word: &str) -> String {
-    todo!()
+    format!("{{{word}}}")
 }
 
 fn main() {

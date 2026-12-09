@@ -36,7 +36,10 @@ case "$action" in
     test)   cargo test   --manifest-path "$manifest" --bin "$bin" ;;
     run)    cargo run -q --manifest-path "$manifest" --bin "$bin" ;;
     check)  cargo check  --manifest-path "$manifest" --bin "$bin" ;;
-    clippy) cargo clippy --manifest-path "$manifest" --bin "$bin" --all-targets ;;
+    # (--all-targets would lint every exercise in the package, so lint this bin
+    #  twice instead: once normally and once with its #[cfg(test)] code)
+    clippy) cargo clippy --manifest-path "$manifest" --bin "$bin" \
+         && cargo clippy --manifest-path "$manifest" --bin "$bin" --profile test ;;
     fmt)    rustfmt --edition 2024 --check "$file" ;;
     *) echo "unknown action '$action' (use test|run|check|clippy|fmt)" >&2; exit 1 ;;
 esac

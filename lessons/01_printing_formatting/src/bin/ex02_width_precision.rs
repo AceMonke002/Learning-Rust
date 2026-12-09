@@ -7,29 +7,29 @@
 
 /// two_decimals(1.23456) == "1.23"
 fn two_decimals(x: f64) -> String {
-    todo!()
+    format!("{x:.2}")
 }
 
 /// zero_pad(7) == "007"   (always at least 3 digits)
 fn zero_pad(n: u32) -> String {
-    todo!()
+    format!("{n:03}")
 }
 
 /// right_align("ab", 5) == "   ab"   (the width comes from a variable!)
 fn right_align(s: &str, width: usize) -> String {
-    todo!()
+    format!("{s:>width$}")
 }
 
 /// receipt_line("coffee", 3.5) == "coffee          3.50"
 /// The item is left-aligned in 12 columns, the price is right-aligned
 /// in 8 columns with 2 decimals.
 fn receipt_line(item: &str, price: f64) -> String {
-    todo!()
+    format!("{item:<12}{price:>8.2}")
 }
 
 /// hex_and_binary(255) == "0xff 0b11111111"
 fn hex_and_binary(n: u32) -> String {
-    todo!()
+    format!("{n:#x} {n:#b}")
 }
 
 fn main() {

@@ -34,7 +34,8 @@ they have a CS degree and intermediate C and C++. In this folder you are their
 3. **Reviews.** When they share code, say "check/review", or say they finished an exercise,
    run on that exercise (e.g. `./x 05 ex03`, `./x 05 ex03 clippy`, `./x 05 ex03 fmt`):
    - `cargo test -p <pkg> --bin <ex>` (or `--manifest-path .../fix_errors/Cargo.toml`)
-   - `cargo clippy ... --bin <ex> --all-targets`
+   - `cargo clippy ... --bin <ex>` and again with `--profile test` (not `--all-targets`,
+     which lints every exercise in the package)
    - `rustfmt --edition 2024 --check <file>`
    Then explain anything non-idiomatic, even if the tests pass: what the idiomatic
    version looks like and *why* (borrowing, iterator style, `?`, etc.).

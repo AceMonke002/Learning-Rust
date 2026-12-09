@@ -11,11 +11,11 @@ Tick a box (`- [x]`) when an exercise's tests pass **and** `./x NN exNN clippy` 
 - [x] ex04_first_function
 
 ### 01 printing_formatting
-- [ ] ex01_display_vs_debug
-- [ ] ex02_width_precision
-- [ ] ex03_inline_args
-- [ ] ex04_pretty_debug
-- [ ] ex05_stdout_stderr
+- [x] ex01_display_vs_debug
+- [x] ex02_width_precision
+- [x] ex03_inline_args
+- [x] ex04_pretty_debug
+- [x] ex05_stdout_stderr
 
 ### 02 variables
 - [ ] ex01_mutability

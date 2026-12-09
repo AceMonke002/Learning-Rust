@@ -11,7 +11,8 @@
 // Test: ./x 01 ex05
 
 fn log_line(level: &str, msg: &str) -> String {
-    todo!()
+    let lev = level.to_uppercase();
+    format!("[{lev}] {msg}")
 }
 
 fn main() {
@@ -19,7 +20,7 @@ fn main() {
     let err = log_line("error", "something broke");
     // TODO 2: send `ok` to stdout and `err` to stderr
     println!("{ok}");
-    println!("{err}");
+    eprintln!("{err}");
 }
 
 #[cfg(test)]
