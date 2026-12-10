@@ -18,7 +18,7 @@ Tick a box (`- [x]`) when an exercise's tests pass **and** `./x NN exNN clippy` 
 - [x] ex05_stdout_stderr
 
 ### 02 variables
-- [ ] ex01_mutability
+- [x] ex01_mutability
 - [ ] ex02_shadowing
 - [ ] ex03_const_static
 - [ ] ex04_type_inference
