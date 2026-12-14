@@ -6,8 +6,7 @@
 // Test: ./x 02 fix02
 
 fn next_level(input: &str) -> u8 {
-    let mut level = input.trim();
-    level = level.parse().unwrap();
+    let level: u8 = input.trim().parse().unwrap();
     level + 1
 }
 

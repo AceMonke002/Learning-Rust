@@ -6,7 +6,7 @@
 // Test: ./x 02 fix01
 
 fn total_after_bonus(base: u32) -> u32 {
-    let score = base;
+    let mut score = base;
     score += 10;
     score
 }

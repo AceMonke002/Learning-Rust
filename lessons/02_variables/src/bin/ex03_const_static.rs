@@ -4,18 +4,18 @@
 //
 // Test: ./x 02 ex03
 
-const SECONDS_PER_MINUTE: u32 = 0; // TODO
-const MINUTES_PER_HOUR: u32 = 0; // TODO
+const SECONDS_PER_MINUTE: u32 = 60; // TODO
+const MINUTES_PER_HOUR: u32 = 60; // TODO
 // TODO: define this from the two constants above (constants can use other constants)
-const SECONDS_PER_HOUR: u32 = 0;
+const SECONDS_PER_HOUR: u32 = SECONDS_PER_MINUTE * MINUTES_PER_HOUR;
 // TODO: one million, written with `_` digit separators so it's readable
-const ONE_MILLION: u64 = 0;
+const ONE_MILLION: u64 = 1_000_000;
 // TODO: should be "rust-learning"
-static APP_NAME: &str = "TODO";
+static APP_NAME: &str = "rust-learning";
 
 /// Use SECONDS_PER_HOUR.
 fn seconds_in_hours(hours: u32) -> u32 {
-    todo!()
+    hours * SECONDS_PER_HOUR
 }
 
 fn main() {

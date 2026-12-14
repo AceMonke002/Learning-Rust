@@ -8,7 +8,9 @@
 /// Shadow `text` with a number: `let text: i32 = text.trim().parse().unwrap();`
 /// (parse and unwrap are covered properly in lessons 06 and 14).
 fn doubled_from_text(text: &str) -> i32 {
-    todo!()
+    let text: i32 = text.trim().parse().unwrap();
+    let answer: i32 = text * 2;
+    answer
 }
 
 /// Shadowing inside a block only lasts until the end of that block.
@@ -16,8 +18,8 @@ fn doubled_from_text(text: &str) -> i32 {
 fn scoped_shadow() -> (i32, i32) {
     let x = 5;
     let inner = {
-        // TODO: shadow x with x * 10, then make this block evaluate to x + 1
-        x
+        let x: i32 = x * 10;
+        x + 1
     };
     (inner, x)
 }

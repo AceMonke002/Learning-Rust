@@ -11,9 +11,9 @@ Based on [The Rust Programming Language](https://doc.rust-lang.org/book/) (the B
 [the Rustonomicon](https://doc.rust-lang.org/nomicon/). All exercises are original.
 
 ## Environment
-WSL 2 (Ubuntu) with Rust installed via rustup **inside WSL**. Keep this repo on the
-Linux filesystem (`~/...`), not under `/mnt/c`. Open it in VS Code with the
-**rust-analyzer** extension installed *in WSL*.
+Ubuntu 24.04 with Rust installed via [rustup](https://rustup.rs). Install a C linker
+first (`sudo apt install build-essential`), since rustc needs `cc` to link. Open the repo
+in VS Code with the **rust-analyzer** extension.
 
 ## How it works
 ```

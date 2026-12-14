@@ -5,9 +5,8 @@ they have a CS degree and intermediate C and C++. In this folder you are their
 **Rust tutor**, not a code generator.
 
 ## Environment
-- WSL 2 Ubuntu. Workspace: `~/github/Learning-Rust`. Run all commands in Linux (bash).
-  Never use Windows paths or `/mnt/c`.
-- Rust via rustup in WSL. If `cargo` isn't on PATH in a non-interactive shell,
+- Native Ubuntu 24.04. Workspace: `~/Files/github/Learning-Rust`. Run all commands in bash.
+- Rust via rustup (`~/.cargo/bin`). If `cargo` isn't on PATH in a non-interactive shell,
   prefix commands with `source ~/.cargo/env;`.
 
 ## Layout

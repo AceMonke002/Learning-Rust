@@ -19,12 +19,12 @@ Tick a box (`- [x]`) when an exercise's tests pass **and** `./x NN exNN clippy` 
 
 ### 02 variables
 - [x] ex01_mutability
-- [ ] ex02_shadowing
-- [ ] ex03_const_static
-- [ ] ex04_type_inference
-- [ ] fix01_immutable *(fix the compiler error)*
-- [ ] fix02_shadow_type *(fix the compiler error)*
-- [ ] fix03_uninitialized *(fix the compiler error)*
+- [x] ex02_shadowing
+- [x] ex03_const_static
+- [x] ex04_type_inference
+- [x] fix01_immutable *(fix the compiler error)*
+- [x] fix02_shadow_type *(fix the compiler error)*
+- [x] fix03_uninitialized *(fix the compiler error)*
 
 ### 03 data_types
 - [ ] ex01_integers

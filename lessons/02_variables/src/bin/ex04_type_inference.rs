@@ -8,13 +8,13 @@
 //
 // Test: ./x 02 ex04
 
-const A: &str = "TODO"; // let a = 42;
-const B: &str = "TODO"; // let b = 2.5;
-const C: &str = "TODO"; // let c = 'z';
-const D: &str = "TODO"; // let d = "hi";
-const E: &str = "TODO"; // let e = 3 > 2;
-const F: &str = "TODO"; // let f = (1, 2.0);
-const G: &str = "TODO"; // let g = [1, 2, 3];
+const A: &str = "i32"; // let a = 42;
+const B: &str = "f64"; // let b = 2.5;
+const C: &str = "char"; // let c = 'z';
+const D: &str = "&str"; // let d = "hi";
+const E: &str = "bool"; // let e = 3 > 2;
+const F: &str = "(i32, f64)"; // let f = (1, 2.0);
+const G: &str = "[i32;3]"; // let g = [1, 2, 3];
 
 fn main() {
     println!("{A} {B} {C} {D} {E} {F} {G}");

@@ -7,7 +7,7 @@
 // Test: ./x 02 fix03
 
 fn describe(n: i32) -> &'static str {
-    let label: &str;
+    let mut label: &str = "not positive";
     if n > 0 {
         label = "positive";
     }
