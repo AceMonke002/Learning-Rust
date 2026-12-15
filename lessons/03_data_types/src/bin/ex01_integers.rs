@@ -6,28 +6,28 @@
 // Test: ./x 03 ex01
 
 fn u8_max() -> u8 {
-    todo!()
+    u8::MAX
 }
 
 /// (smallest i16, largest i16)
 fn i16_range() -> (i16, i16) {
-    todo!()
+    (i16::MIN, i16::MAX)
 }
 
 /// How many bits are in a u64? (there's a constant for this too)
 fn bits_in_u64() -> u32 {
-    todo!()
+    u64::BITS
 }
 
 /// Size of `usize` in bytes on this machine. Hint: std::mem::size_of::<usize>()
 fn usize_bytes() -> usize {
-    todo!()
+    std::mem::size_of::<usize>()
 }
 
 /// Return (255 written as hex, 15 written as octal, 10 written as binary,
 /// the ASCII code of 'A' written as a byte literal).
 fn literals() -> (u32, u32, u32, u8) {
-    todo!()
+    (0xff, 0o17, 0b1010, b'A')
 }
 
 fn main() {

@@ -6,7 +6,9 @@
 // Test: ./x 03 fix03
 
 fn mean(total: i32, count: i32) -> f64 {
-    total / count
+    let x = f64::from(total);
+    let y = f64::from(count);
+    x / y
 }
 
 fn main() {

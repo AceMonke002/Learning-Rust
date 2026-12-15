@@ -6,22 +6,23 @@
 
 /// Destructure the tuple with `let (n, c) = pair;` and return it reversed.
 fn swap_pair(pair: (i32, char)) -> (char, i32) {
-    todo!()
+    let (n, c) = pair;
+    (c, n)
 }
 
 /// Return the middle element using tuple indexing (`t.0`, `t.1`, ...).
 fn middle_of(t: (i32, f64, bool)) -> f64 {
-    todo!()
+    t.1
 }
 
 /// An array of five 7s. Use the repeat syntax `[value; count]`.
 fn sevens() -> [u8; 5] {
-    todo!()
+    [7; 5]
 }
 
 /// first + last element of the array
 fn ends_sum(a: [i32; 4]) -> i32 {
-    todo!()
+    a[0] + a[3]
 }
 
 fn main() {

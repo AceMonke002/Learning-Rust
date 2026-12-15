@@ -10,22 +10,22 @@
 
 /// Some(sum), or None if it overflowed.
 fn add_checked(a: u8, b: u8) -> Option<u8> {
-    todo!()
+    a.checked_add(b)
 }
 
 /// Wrap around modulo 256, like unsigned arithmetic in C.
 fn add_wrapping(a: u8, b: u8) -> u8 {
-    todo!()
+    a.wrapping_add(b)
 }
 
 /// Clamp at u8::MAX.
 fn add_saturating(a: u8, b: u8) -> u8 {
-    todo!()
+    a.saturating_add(b)
 }
 
 /// (wrapped result, did it overflow?)
 fn add_overflowing(a: u8, b: u8) -> (u8, bool) {
-    todo!()
+    a.overflowing_add(b)
 }
 
 fn main() {

@@ -8,27 +8,29 @@
 
 /// Keep only the low 8 bits.
 fn truncate_to_u8(x: i32) -> u8 {
-    todo!()
+    x as u8
 }
 
 /// Float to int with `as`: truncates toward zero, saturates, NaN becomes 0.
 fn float_to_int(f: f64) -> i32 {
-    todo!()
+    f as i32
 }
 
 /// The Unicode code point of a char.
 fn code_point(c: char) -> u32 {
-    todo!()
+    c as u32
 }
 
 /// digit_to_char(7) == '7'. Hint: b'0' is a u8, and only u8 can be cast to char with `as`.
 fn digit_to_char(d: u8) -> char {
-    todo!()
+    (b'0' + d) as char
 }
 
 /// average(3, 4) == 3.5. Convert to f64 BEFORE dividing.
 fn average(a: i32, b: i32) -> f64 {
-    todo!()
+    let x = a as f64;
+    let y = b as f64;
+    (x + y) / 2.0
 }
 
 fn main() {

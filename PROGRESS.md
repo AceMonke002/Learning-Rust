@@ -27,13 +27,13 @@ Tick a box (`- [x]`) when an exercise's tests pass **and** `./x NN exNN clippy` 
 - [x] fix03_uninitialized *(fix the compiler error)*
 
 ### 03 data_types
-- [ ] ex01_integers
-- [ ] ex02_overflow
-- [ ] ex03_tuples_arrays
-- [ ] ex04_casting
-- [ ] fix01_mixed_ints *(fix the compiler error)*
-- [ ] fix02_array_index *(fix the compiler error)*
-- [ ] fix03_int_float *(fix the compiler error)*
+- [x] ex01_integers
+- [x] ex02_overflow
+- [x] ex03_tuples_arrays
+- [x] ex04_casting
+- [x] fix01_mixed_ints *(fix the compiler error)*
+- [x] fix02_array_index *(fix the compiler error)*
+- [x] fix03_int_float *(fix the compiler error)*
 
 ### 04 functions
 - [ ] ex01_parameters

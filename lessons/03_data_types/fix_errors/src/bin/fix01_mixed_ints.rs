@@ -6,7 +6,7 @@
 // Test: ./x 03 fix01
 
 fn total_bytes(count: u32, size: u64) -> u64 {
-    count * size
+    count as u64 * size
 }
 
 fn main() {

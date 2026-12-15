@@ -9,7 +9,7 @@
 
 fn last_of_three() -> i32 {
     let values = [10, 20, 30];
-    values[3]
+    values[2]
 }
 
 fn main() {
