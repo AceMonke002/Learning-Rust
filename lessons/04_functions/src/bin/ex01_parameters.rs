@@ -6,16 +6,16 @@
 // Test: ./x 04 ex01
 
 fn rectangle_area(width: u32, height: u32) -> u32 {
-    todo!()
+    width * height
 }
 
 fn rectangle_perimeter(width: u32, height: u32) -> u32 {
-    todo!()
+    (width + height) * 2
 }
 
 /// Reuse `rectangle_area`: a square is a rectangle with equal sides.
 fn square_area(side: u32) -> u32 {
-    todo!()
+    rectangle_area(side, side)
 }
 
 fn main() {

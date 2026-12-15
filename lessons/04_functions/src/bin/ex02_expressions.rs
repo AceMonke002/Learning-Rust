@@ -7,18 +7,20 @@
 
 /// F = C * 9 / 5 + 32
 fn c_to_f(c: f64) -> f64 {
-    todo!()
+    c * 9.0 / 5.0 + 32.0
 }
 
 /// C = (F - 32) * 5 / 9
 fn f_to_c(f: f64) -> f64 {
-    todo!()
+    (f - 32.0) * 5.0 / 9.0
 }
 
 /// a² + b², computed with a block expression:
 ///     let a_sq = { ... };  // the block's last expression is its value
 fn sum_of_squares(a: i32, b: i32) -> i32 {
-    todo!()
+    let a_sq = {a * a};
+    let b_sq = {b * b};
+    a_sq + b_sq
 }
 
 fn main() {

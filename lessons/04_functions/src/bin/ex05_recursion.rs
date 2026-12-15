@@ -6,12 +6,20 @@
 
 /// 0! = 1, n! = n * (n-1)!
 fn factorial(n: u64) -> u64 {
-    todo!()
+    if n == 0 {
+        1
+    } else {
+        n * factorial(n - 1)
+    }
 }
 
 /// gcd(a, 0) = a, gcd(a, b) = gcd(b, a % b)   (Euclid)
 fn gcd(a: u64, b: u64) -> u64 {
-    todo!()
+    if b == 0 {
+        a
+    } else {
+        gcd(b, a % b)
+    }
 }
 
 fn main() {

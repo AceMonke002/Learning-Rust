@@ -7,18 +7,20 @@
 
 /// (quotient, remainder)
 fn div_rem(a: i32, b: i32) -> (i32, i32) {
-    todo!()
+    (a / b, a % b)
 }
 
 /// (smallest, largest) of three. Hint: integers have `.min()` and `.max()` methods.
 fn min_max(a: i32, b: i32, c: i32) -> (i32, i32) {
-    todo!()
+    let min: i32 = a.min(b).min(c);
+    let max: i32 = a.max(b).max(c);
+    (min, max)
 }
 
 /// Split "Ada Lovelace" into ("Ada", "Lovelace") at the first space.
 /// Hint: `full.split_once(' ')` returns an Option. Call `.unwrap()` on it for now.
 fn split_name(full: &str) -> (&str, &str) {
-    todo!()
+    full.split_once(' ').unwrap()
 }
 
 fn main() {

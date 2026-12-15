@@ -4,7 +4,7 @@
 //
 // Test: ./x 04 fix02
 
-fn add(a, b) -> i64 {
+fn add(a: i64, b: i64) -> i64 {
     a + b
 }
 

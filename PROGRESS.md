@@ -36,14 +36,14 @@ Tick a box (`- [x]`) when an exercise's tests pass **and** `./x NN exNN clippy` 
 - [x] fix03_int_float *(fix the compiler error)*
 
 ### 04 functions
-- [ ] ex01_parameters
-- [ ] ex02_expressions
-- [ ] ex03_multiple_returns
-- [ ] ex04_early_return
-- [ ] ex05_recursion
-- [ ] fix01_semicolon *(fix the compiler error)*
-- [ ] fix02_param_types *(fix the compiler error)*
-- [ ] fix03_return_type *(fix the compiler error)*
+- [x] ex01_parameters
+- [x] ex02_expressions
+- [x] ex03_multiple_returns
+- [x] ex04_early_return
+- [x] ex05_recursion
+- [x] fix01_semicolon *(fix the compiler error)*
+- [x] fix02_param_types *(fix the compiler error)*
+- [x] fix03_return_type *(fix the compiler error)*
 
 ### 05 control_flow
 - [ ] ex01_if_else

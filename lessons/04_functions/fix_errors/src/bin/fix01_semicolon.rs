@@ -5,7 +5,7 @@
 // Test: ./x 04 fix01
 
 fn square(x: i32) -> i32 {
-    x * x;
+    x * x
 }
 
 fn main() {

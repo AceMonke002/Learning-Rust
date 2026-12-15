@@ -8,12 +8,24 @@
 
 /// None when dividing by zero, otherwise Some(a / b).
 fn safe_divide(a: i32, b: i32) -> Option<i32> {
-    todo!()
+    if b == 0{
+        None
+    } else {
+        Some(a / b)
+    }
 }
 
 /// below 0 -> "freezing", below 20 -> "mild", otherwise "hot"
 fn classify_temp(t: i32) -> &'static str {
-    todo!()
+    if t < 0 {
+        return "freezing"
+    } 
+    if t < 20 {
+        "mild"
+    } 
+    else {
+        "hot" 
+    }
 }
 
 fn main() {
