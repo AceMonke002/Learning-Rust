@@ -8,11 +8,26 @@
 // Test: ./x 05 ex05
 
 fn fizzbuzz(n: u32) -> String {
-    todo!()
+    if n.is_multiple_of(3) && n.is_multiple_of(5) {
+        "FizzBuzz".to_string()
+    } else if n.is_multiple_of(5) {
+        "Buzz".to_string()
+    } else if n.is_multiple_of(3) {
+        "Fizz".to_string()
+    } else {
+        n.to_string()
+    }
 }
 
 fn fizzbuzz_upto(n: u32) -> String {
-    todo!()
+    let mut response = String::new();
+    for i in 1 .. n + 1 {
+        if !response.is_empty(){
+            response += " ";
+        }
+        response += &fizzbuzz(i);
+    }
+    response
 }
 
 fn main() {

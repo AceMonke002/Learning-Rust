@@ -5,7 +5,7 @@
 // Test: ./x 05 fix01
 
 fn describe(n: i32) -> String {
-    let label = if n % 2 == 0 { "even" } else { 1 };
+    let label = if n % 2 == 0 { "even".to_string() } else { "odd".to_string() };
     format!("{n} is {label}")
 }
 

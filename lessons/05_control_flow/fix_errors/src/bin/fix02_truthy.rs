@@ -6,7 +6,8 @@
 // Test: ./x 05 fix02
 
 fn is_nonzero(n: i32) -> bool {
-    if n { true } else { false }
+    // if n { true } else { false }
+    n != 0
 }
 
 fn main() {

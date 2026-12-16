@@ -6,12 +6,28 @@
 
 /// "positive", "negative" or "zero"
 fn sign(n: i32) -> &'static str {
-    todo!()
+    if n > 0 { 
+        "positive"
+    } else if  n < 0 {
+        "negative" 
+    } else {
+        "zero" 
+    }
 }
 
 /// 90+ 'A', 80+ 'B', 70+ 'C', 60+ 'D', otherwise 'F'
 fn grade(score: u32) -> char {
-    todo!()
+    if score >= 90 {
+        'A'
+    } else if score >= 80 {
+        'B'
+    } else if score >= 70 {
+        'C'
+    } else if score >= 60 {
+        'D'
+    } else {
+        'F'
+    }
 }
 
 fn main() {

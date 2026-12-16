@@ -7,23 +7,47 @@
 /// Smallest power of two that is >= n (n >= 1).
 /// Use `loop` and `break <value>` to get the result out of the loop.
 fn next_power_of_two(n: u32) -> u32 {
-    todo!()
+    let mut p = 1;
+    loop {
+        if p >= n {
+            break p;
+        }
+        p *= 2;
+    }
 }
 
 /// Number of decimal digits in n (0 has 1 digit). Use `while`.
 fn digit_count(n: u32) -> u32 {
-    todo!()
+    let mut p = n;
+    let mut c = 0;
+    if p == 0 {
+        return 1;
+    }
+    while p > 0 {
+        p /= 10;
+        c += 1
+    }
+    c
 }
 
 /// Sum of all numbers from a to b, both included. Use `for` with `a..=b`.
 fn sum_inclusive(a: u32, b: u32) -> u32 {
-    todo!()
+    let mut n = 0;
+    for i in a..=b {
+        n += i;
+    }
+    n
 }
 
 /// countdown(3) == "3 2 1 liftoff". Use `for` over `(1..=n).rev()`.
 /// Hint: `let mut s = String::new(); s.push_str(...)`, or `s += &format!(...)`.
 fn countdown(n: u32) -> String {
-    todo!()
+    let mut s = String::new();
+    for i in (1..=n).rev() {
+        s += &format!("{i} ");
+    }
+    s += "liftoff";
+    s
 }
 
 fn main() {

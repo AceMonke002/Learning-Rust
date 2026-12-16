@@ -7,7 +7,7 @@
 
 fn sum_below(n: u32) -> u32 {
     let mut total = 0;
-    for (let mut i = 0; i < n; i++) {
+    for i in 1..n {
         total += i;
     }
     total

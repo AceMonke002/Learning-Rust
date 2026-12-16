@@ -9,7 +9,16 @@
 // Test: ./x 05 ex04
 
 fn smallest_factor_pair(n: u32) -> Option<(u32, u32)> {
-    todo!()
+    let mut found = None;
+    'outer: for i in 2..n {
+        for j in i..n {
+            if i * j == n { 
+                found = Some((i, j)); 
+                break 'outer;
+            }
+        }
+    }
+    found
 }
 
 fn main() {

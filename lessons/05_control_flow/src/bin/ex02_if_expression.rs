@@ -6,17 +6,21 @@
 // Test: ./x 05 ex02
 
 fn abs_value(n: i32) -> i32 {
-    todo!()
+    if n < 0 { n.abs() } else { n }
 }
 
 /// Members get 10% off.
 fn final_price(price: f64, member: bool) -> f64 {
-    todo!()
+    if member { price * 0.9 } else { price }
 }
 
 /// "1 item" or "N items"
 fn pluralize(n: u32) -> String {
-    todo!()
+    if n == 1 {
+        "1 item".to_string()
+    } else {
+        format!("{n} items")
+    }
 }
 
 fn main() {

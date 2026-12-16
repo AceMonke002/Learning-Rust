@@ -46,15 +46,15 @@ Tick a box (`- [x]`) when an exercise's tests pass **and** `./x NN exNN clippy` 
 - [x] fix03_return_type *(fix the compiler error)*
 
 ### 05 control_flow
-- [ ] ex01_if_else
-- [ ] ex02_if_expression
-- [ ] ex03_loops
-- [ ] ex04_labels
-- [ ] ex05_fizzbuzz
-- [ ] ex06_collatz
-- [ ] fix01_if_types *(fix the compiler error)*
-- [ ] fix02_truthy *(fix the compiler error)*
-- [ ] fix03_c_style_for *(fix the compiler error)*
+- [x] ex01_if_else
+- [x] ex02_if_expression
+- [x] ex03_loops
+- [x] ex04_labels
+- [x] ex05_fizzbuzz
+- [x] ex06_collatz
+- [x] fix01_if_types *(fix the compiler error)*
+- [x] fix02_truthy *(fix the compiler error)*
+- [x] fix03_c_style_for *(fix the compiler error)*
 
 ### 06 user_input
 - [ ] ex01_read_line

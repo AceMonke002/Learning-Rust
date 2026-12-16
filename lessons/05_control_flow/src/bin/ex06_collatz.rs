@@ -9,11 +9,33 @@
 // Test: ./x 05 ex06
 
 fn collatz_steps(n: u64) -> u32 {
-    todo!()
+    let mut m = n;
+    let mut c = 0;
+    while m != 1 {
+        if m.is_multiple_of(2) {
+            m /= 2;
+            c += 1;
+        } else {
+            m *= 3;
+            m += 1;
+            c += 1;
+        }
+    }
+    c
 }
 
 fn longest_below(limit: u64) -> (u64, u32) {
-    todo!()
+    let mut steps: u32;
+    let mut temp: u32 = 0;
+    let mut index: u64 = 0;
+    for i in 1..limit{
+        steps = collatz_steps(i);
+        if temp < steps {
+            temp = steps;
+            index = i;
+        }
+    }
+    (index, temp)
 }
 
 fn main() {
